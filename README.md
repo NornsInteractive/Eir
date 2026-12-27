@@ -1,5 +1,13 @@
 # Eir
 
+[English](README.en.md)
+
+## 快速体验
+
+从 [v1.0.40 发布页](https://github.com/NornsInteractive/Eir/releases/tag/v1.0.40) 可确认 Windows x64 ZIP、商店 MSIX 与 APK 附件；需要安装时选对应设备包，未签名商店提报包不可当普通安装包。Web 可使用原文列出的放映室。两个参与者需主动同意且拥有素材播放/传输权利；先用短 MP4（H.264/AAC）与自己可访问的信令地址建立两人房间，私下分享邀请。准备好后在房主端播放、暂停、跳转并观察另一端播放位置。投屏/麦克风必须经系统授权，结束分享请停止采集。
+
+失败排查：确认两端使用同一可达信令、HTTPS/WSS、浏览器是否允许自动播放和权限、媒体是否支持；严格 NAT 可能无法建立首版直连。不要公开分享房间邀请或绕过 DRM。路径 `artifacts/mvp/RUN.md` 属于本地交付记录，本仓库没有追踪该文件；参见 [执行记录](docs/MVP-EXECUTION.md)。
+
 [![Privacy Policy](https://img.shields.io/badge/Privacy%20Policy-Bilingual-blue.svg)](PRIVACY.md)
 [![Release](https://img.shields.io/github/v/release/NornsInteractive/Eir)](https://github.com/NornsInteractive/Eir/releases/latest)
 
